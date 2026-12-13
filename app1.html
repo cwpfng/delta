@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'unsafe-inline' https://cdnjs.cloudflare.com; style-src 'unsafe-inline'; img-src 'self' data: blob: https:; media-src blob:; worker-src blob:; connect-src https://script.google.com https://script.googleusercontent.com; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="theme-color" content="#0a3a2c">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E%F0%9F%97%B3%EF%B8%8F%3C/text%3E%3C/svg%3E">
+<meta property="og:type" content="website"><meta property="og:title" content="Member Portal - CWPF Delta State"><meta property="og:description" content="Member register for the Christian Women Political Forum, Delta State.">
+<script>document.documentElement.classList.add("js")</script>
+<title>Member Register</title>
+<style>
+:root{--g:#0e4d3a;--ink:#12201b;--bg:#f2f5f3;--card:#fff;--line:#d5ddd8;--amber:#d99a00;--red:#b3261e}
+@media(prefers-color-scheme:dark){:root{--ink:#e8efeb;--bg:#101714;--card:#18211d;--line:#2c3a34;--g:#4fb58f}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 system-ui,"Segoe UI",Roboto,sans-serif}
+header{background:#0e4d3a;color:#fff;padding:12px 16px;display:flex;align-items:center;gap:12px;border-bottom:4px solid var(--amber)}
+#logo{width:44px;height:44px;border-radius:8px;background:#fff;object-fit:contain;display:flex;align-items:center;justify-content:center;color:#0e4d3a;font-weight:700;font-size:11px}
+.home{margin-left:auto;color:#fff;font-size:14px;text-decoration:none;border:1px solid rgba(255,255,255,.5);padding:6px 10px;border-radius:8px;white-space:nowrap}
+header h1{font-size:17px;margin:0;line-height:1.2}header small{opacity:.85}
+main{max-width:640px;margin:0 auto;padding:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin-bottom:14px}
+label{display:block;font-weight:600;font-size:14px;margin:12px 0 4px}
+input,select,button{width:100%;font:inherit;padding:11px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink)}
+button{background:var(--g);color:#fff;border:0;font-weight:600;margin-top:14px;cursor:pointer}
+button.alt{background:transparent;color:var(--g);border:1px solid var(--g)}
+button.sm{width:auto;margin:0;padding:6px 12px;font-size:14px}
+button:disabled{opacity:.5}
+:focus-visible{outline:3px solid var(--amber);outline-offset:1px}
+nav{display:flex;gap:6px;margin-bottom:14px;flex-wrap:wrap}nav button{flex:1;margin:0;padding:9px;background:var(--card);color:var(--ink);border:1px solid var(--line)}
+nav button.on{background:var(--g);color:#fff;border-color:var(--g)}
+.msg{padding:10px;border-radius:8px;margin-top:12px;font-size:14px}.err{background:#fde8e6;color:var(--red)}.ok{background:#e1f3ea;color:#0e4d3a}
+.hint{font-size:13px;opacity:.8;margin-top:4px}
+.m{display:flex;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}.m:last-child{border:0}
+.m img,.m .ph{width:56px;height:56px;border-radius:8px;object-fit:cover;background:var(--line);flex:none}
+.m b{display:block}.m span{font-size:13px;opacity:.85}.m>div{flex:1}
+.tag{display:inline-block;font-size:11px;padding:1px 7px;border-radius:10px;background:var(--amber);color:#000;margin-left:6px}
+.dim{opacity:.55}.hide{display:none}
+#reader{width:100%;margin-top:8px}
+dl{margin:8px 0}dt{font-size:13px;opacity:.7;margin-top:8px}dd{margin:0;font-weight:600}
+.bulkrow{display:flex;flex-wrap:wrap;gap:5mm;justify-content:center;break-inside:avoid}
+.printarea{display:flex;flex-direction:column;gap:6mm;align-items:center}
+.idc,.idc *{box-sizing:border-box}
+.idc{width:85.6mm;height:54mm;border-radius:3mm;background:#fff;color:#12201b;border:.3mm solid #8a948f;overflow:hidden;display:flex;flex-direction:column;font-family:system-ui,sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.ih{height:11mm;background:#0e4d3a;color:#fff;display:flex;align-items:center;gap:2mm;padding:0 3mm;border-bottom:.8mm solid #d99a00}
+.il{width:8mm;height:8mm;border-radius:1.5mm;background:#fff;display:flex;align-items:center;justify-content:center;color:#0e4d3a;font:700 2mm sans-serif;overflow:hidden}.il img{width:100%;height:100%;object-fit:contain}
+.in{font-weight:800;font-size:3.4mm;line-height:1.1;text-transform:uppercase;letter-spacing:.2mm}
+.ib{flex:1;display:flex;gap:3mm;padding:3mm 4mm;align-items:center;min-height:0}
+.ip{width:22mm;height:28mm;object-fit:cover;border-radius:1.5mm;background:#d5ddd8;flex:none}
+.it{display:flex;flex-direction:column;gap:1mm;min-width:0}.it b{font-size:3.8mm;line-height:1.15}.it span{font-size:2.9mm;line-height:1.25}.it .no{font-weight:700;color:#0e4d3a;font-size:2.7mm}
+.is{height:7mm;background:#d99a00;color:#000;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:3.4mm;letter-spacing:.3mm}
+.bk{flex-direction:row;align-items:center;gap:4mm;padding:0 4mm}
+.qrw{width:40mm;height:40mm;flex:none;background:#fff;padding:2mm;border:.3mm solid #d5ddd8}
+.qrs,.qrs svg{width:100%;height:100%;display:block}
+@media print{
+ body{background:#fff!important;color:#000}
+ header,nav,#login,.noprint{display:none!important}
+ main{padding:0;max-width:none}
+ #card.card,#cards.card{border:0;padding:0;margin:0}
+ @page{size:A4;margin:12mm}
+}
+
+.skip{position:absolute;left:-999px;top:8px;background:#fff;color:#000;padding:12px 16px;border-radius:8px;z-index:30;font-weight:700}.skip:focus{left:8px}
+html{-webkit-text-size-adjust:100%}img,svg,video{max-width:100%}body{overflow-wrap:break-word}
+a.btn,.btn,button,.bar a,input:not([type=checkbox]),select{min-height:44px}
+.links a{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}
+.menu-btn{display:none;min-height:44px;padding:0 16px;border:2px solid #fff;border-radius:8px;background:transparent;color:#fff;font:700 15px system-ui;cursor:pointer}
+@media(max-width:767px){.links{flex-wrap:wrap;overflow:visible;white-space:normal}
+.js .menu-btn{display:inline-flex;align-items:center}.js .links{display:none;flex-direction:column;gap:0}.js .links.open{display:flex}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+</style></head><body>
+<a class="skip" href="#main">Skip to main content</a>
+<header><div id="logo">LOGO</div><div><h1 id="title">Group Name</h1><small id="who">Delta State member register</small></div><a class="home" href="index.html">&larr; Home</a></header>
+<main id="main">
+<div id="net" class="hide msg err" role="status">You are offline. Changes cannot be saved until you reconnect.</div>
+<section id="login" class="card">
+  <label for="lp">Phone number</label><input id="lp" inputmode="tel" autocomplete="username">
+  <label for="lpin">Password (members: your PIN)</label><input id="lpin" type="password" autocomplete="current-password">
+  <button id="lbtn" onclick="doLogin()">Log in</button><div id="lmsg"></div>
+</section>
+
+<section id="app" class="hide">
+  <nav id="nav"></nav>
+
+  <div id="add" class="card hide">
+    <label for="photo">Photo</label>
+    <input id="photo" type="file" accept="image/*" capture="user" onchange="doPhoto(this)">
+    <img id="prev" class="hide" alt="Photo preview" style="width:96px;height:96px;object-fit:cover;border-radius:8px;margin-top:8px">
+    <label for="name">Full name</label><input id="name" autocomplete="off">
+    <label for="phone">Phone number</label><input id="phone" inputmode="tel">
+    <label for="occ">Occupation</label><input id="occ">
+    <label for="level">Level</label>
+    <select id="level" onchange="fillPos('level','pos')"><option>Member</option><option>Unit</option><option>Ward</option><option>LG</option></select>
+    <label for="pos">Position</label><select id="pos"></select>
+    <label for="pu">Polling unit code (9 digits on the front of the voter card)</label>
+    <input id="pu" inputmode="numeric" maxlength="9" oninput="parsePU('pu','puinfo')">
+    <div id="puinfo" class="hint"></div>
+    <button class="alt" onclick="startScan()">Scan voter card QR</button>
+    <input id="qrfile" type="file" accept="image/*" capture="environment" class="hide" onchange="scanPhoto(this)">
+    <button class="alt hide" id="qrphoto" onclick="qrfile.click()">Scan from a photo instead</button>
+    <div id="reader"></div><div id="qrout" class="hint"></div>
+    <label for="mpin">Starting PIN for the member's own login</label>
+    <input id="mpin" inputmode="numeric" autocomplete="off"><div class="hint">The member logs in with their phone number and this PIN. Share it with them privately.</div>
+    <button id="save" onclick="saveMember()">Save member</button><div id="amsg"></div>
+  </div>
+
+  <div id="list" class="card hide">
+    <div id="editbox" class="hide">
+      <b>Edit member</b><input type="hidden" id="eid">
+      <label for="ename">Full name</label><input id="ename">
+      <label for="ephone">Phone number</label><input id="ephone" inputmode="tel">
+      <label for="eocc">Occupation</label><input id="eocc">
+      <label for="elevel">Level</label>
+      <select id="elevel" onchange="fillPos('elevel','epos')"><option>Member</option><option>Unit</option><option>Ward</option><option>LG</option></select>
+      <label for="epos">Position</label><select id="epos"></select>
+      <label for="epu">Polling unit code</label><input id="epu" inputmode="numeric" maxlength="9" oninput="parsePU('epu','epuinfo')"><div id="epuinfo" class="hint"></div>
+      <label for="estatus">Status</label>
+      <select id="estatus"><option>Active</option><option>Inactive</option><option>Archived</option></select>
+      <div class="hint">Inactive and Archived members cannot log in. Archived members are hidden from everyone except the Super Admin.</div>
+      <button onclick="saveEdit()">Save changes</button><button class="alt" onclick="$('editbox').classList.add('hide')">Cancel</button><div id="emsg"></div><hr style="margin:16px 0;border:0;border-top:1px solid var(--line)">
+    </div>
+    <input id="q" placeholder="Search name, phone or position" oninput="renderList()">
+    <select id="sf" class="hide" onchange="renderList()" style="margin-top:8px"><option value="live">Active and Inactive</option><option>Active</option><option>Inactive</option><option>Archived</option><option value="all">All</option></select>
+    <div id="cnt" class="hint"></div><div id="rows"></div>
+  </div>
+
+  <div id="req" class="card hide"><b>Passcode change requests</b><div id="reqs" class="hint">Loading...</div><div id="rqmsg"></div></div>
+
+  <div id="acc" class="card hide">
+    <b id="acctitle"></b>
+    <div id="lgawrap" class="hide"><label for="lga">LGA</label><select id="lga"></select></div>
+    <label for="code" id="codelbl">Area code</label><input id="code" inputmode="numeric">
+    <label for="an">Name</label><input id="an"><label for="ap">Phone</label><input id="ap" inputmode="tel">
+    <label for="apin">Temporary password</label><input id="apin" autocomplete="off"><div class="hint">At least 8 characters with an uppercase letter, a lowercase letter and a number. They must change it when they first log in.</div>
+    <button onclick="makeUser()">Create account</button><button class="alt hide" id="presbtn" onclick="makePres()">Create President account instead</button><div id="accmsg"></div>
+    <div id="ulist" style="margin-top:14px"></div>
+  </div>
+
+  <div id="cards" class="card hide">
+    <div id="apv" class="noprint hide">
+      <b>Approve ID cards</b><div class="hint">Only approved members can get an ID card.</div>
+      <select id="cf" onchange="renderCards()" style="margin-top:8px"><option value="pending">Waiting for approval</option><option value="approved">Approved</option></select>
+      <input id="cq" placeholder="Search name or position" oninput="renderCards()" style="margin-top:8px">
+      <div id="ccnt" class="hint"></div>
+      <button id="apall" onclick="approveAll()">Approve all in this list</button>
+      <div id="crows"></div><div id="cmsg2"></div>
+    </div>
+    <div id="bulk" class="hide">
+      <div class="noprint">
+        <hr style="margin:16px 0;border:0;border-top:1px solid var(--line)">
+        <b>Print cards in bulk</b><div class="hint">Approved members in your area, up to 40 at a time. Each member's front and back sit side by side.</div>
+        <label style="font-weight:400"><input type="checkbox" id="newonly" checked style="width:auto"> Only cards not generated before (gives the next batch each time)</label>
+        <button id="bbtn" onclick="bulkCards()">Generate cards</button><div id="bmsg"></div>
+        <button class="hide" id="bprint" onclick="window.print()">Print these cards</button>
+      </div>
+      <div id="bulkbox" style="margin-top:12px"></div>
+    </div>
+  </div>
+
+  <div id="card" class="card hide">
+    <b class="noprint">Membership ID card</b>
+    <div class="hint noprint">Front and back. Print on card stock and cut along the border.</div>
+    <div id="cardbox" style="margin-top:12px"></div>
+    <button class="noprint" onclick="window.print()">Print card</button>
+    <button class="alt noprint" id="cardback" onclick="tab('list')">Back to members</button>
+  </div>
+
+  <div id="pw" class="card hide">
+    <b>Change my password</b><div class="hint">Use at least 8 characters with an uppercase letter, a lowercase letter and a number.</div>
+    <label for="opw">Current password</label><input id="opw" type="password" autocomplete="current-password">
+    <label for="npw">New password</label><input id="npw" type="password" autocomplete="new-password">
+    <label for="npw2">Repeat new password</label><input id="npw2" type="password" autocomplete="new-password">
+    <button id="cbtn" onclick="changePw()">Change password</button><div id="cmsg"></div>
+  </div>
+
+  <div id="me" class="card hide">
+    <div id="mebox"></div>
+    <hr style="margin:16px 0;border:0;border-top:1px solid var(--line)">
+    <b>Change my passcode</b>
+    <div class="hint">Your new passcode only takes effect after the admin approves it.</div>
+    <div id="pinform">
+      <label for="np">New PIN (min 4 digits)</label><input id="np" type="password" inputmode="numeric" autocomplete="new-password">
+      <label for="np2">Repeat new PIN</label><input id="np2" type="password" inputmode="numeric" autocomplete="new-password">
+      <button id="pbtn" onclick="reqPin()">Request passcode change</button>
+    </div><div id="pmsg"></div>
+  </div>
+</section>
+</main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html5-qrcode/2.3.8/html5-qrcode.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"></script>
+<script>
+const API='PASTE_YOUR_WEB_APP_URL_HERE';   // Apps Script web app URL (ends in /exec)
+const GROUP_NAME='Group Name';             // the group's name
+const LOGO='';                             // logo URL or data:image/png;base64,...
+const LGAS=['Aniocha North','Aniocha South','Bomadi','Burutu','Ethiope East','Ethiope West','Ika North East','Ika South','Isoko North','Isoko South','Ndokwa East','Ndokwa West','Okpe','Oshimili North','Oshimili South','Patani','Sapele','Udu','Ughelli North','Ughelli South','Ukwuani','Uvwie','Warri North','Warri South','Warri South West'];
+const POS={LG:['Chairman','Secretary','PRO','Mobilization Officer','Treasurer','Other'],Ward:['Chairman','Secretary','PRO','Mobilization Officer','Treasurer','Other'],Unit:['Coordinator','Secretary','PRO','Mobilization Officer','Other'],Member:['Member']};
+const NEXT={SUPER:'LG secretary',LG:'Ward secretary',WARD:'Unit leader'};
+const TABS={SUPER:['add','list','cards','req','acc','pw'],LG:['add','list','cards','acc','pw'],WARD:['add','list','cards','acc','pw'],UNIT:['add','list','pw'],PRESIDENT:['list','cards','pw'],MEMBER:['me','card']};
+const TL={add:'Register',list:'Members',req:'Requests',acc:'Accounts',me:'My details',pw:'Password',card:'ID card',cards:'Cards'};
+const ROLE={SUPER:'Super Admin',LG:'LG Secretary',WARD:'Ward Secretary',UNIT:'Unit Leader',PRESIDENT:'President',MEMBER:'Member'};
+let T='',U=null,DATA=[],PHOTO='',QR='',scanner=null;
+const $=id=>document.getElementById(id);
+document.title=GROUP_NAME;$('title').textContent=GROUP_NAME;
+if(LOGO){const i=document.createElement('img');i.id='logo';i.src=LOGO;i.alt='Logo';$('logo').replaceWith(i)}
+LGAS.forEach((n,i)=>$('lga').add(new Option(String(i+1).padStart(2,'0')+' - '+n,String(i+1).padStart(2,'0'))));
+fillPos('level','pos');fillPos('elevel','epos');
+
+let idle;function bump(){clearTimeout(idle);if(T)idle=setTimeout(()=>{logout();msg('lmsg','You were logged out after 15 minutes of inactivity.')},900000)}
+['click','keydown','touchstart'].forEach(ev=>document.addEventListener(ev,bump,{passive:true}));
+function call(action,args,btn){
+  if(btn)btn.disabled=true;bump();
+  const ac=new AbortController(),to=setTimeout(()=>ac.abort(),30000);
+  return fetch(API,{method:'POST',body:JSON.stringify({action,token:T,args:args||{}}),signal:ac.signal,referrerPolicy:'no-referrer'})   // no custom headers: avoids browser preflight
+    .then(r=>r.json()).then(j=>{if(!j.ok)throw new Error(j.error);return j.data})
+    .catch(e=>{const m=e.name==='AbortError'?'The server took too long. Please try again.':e.message==='Failed to fetch'?'Network problem. Check your connection and try again.':e.message;
+      if(/Session expired/.test(m)&&T){logout();msg('lmsg',m)}throw new Error(m)})
+    .finally(()=>{clearTimeout(to);if(btn)btn.disabled=false});
+}
+window.addEventListener('offline',()=>$('net').classList.remove('hide'));window.addEventListener('online',()=>$('net').classList.add('hide'));
+$('lpin').addEventListener('keydown',e=>{if(e.key==='Enter')doLogin()});
+function msg(id,t,ok){$(id).innerHTML=t?'<div role="status" class="msg '+(ok?'ok':'err')+'">'+esc(t)+'</div>':''}
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[c])}
+function where(p){return p&&p.length===9?(LGAS[+p.slice(2,4)-1]||'Unknown LGA')+', Ward '+p.slice(4,6)+', Unit '+p.slice(6):''}
+
+function doLogin(){call('login',{phone:$('lp').value,pin:$('lpin').value},$('lbtn')).then(r=>{
+  T=r.token;U=r.user;$('login').classList.add('hide');$('app').classList.remove('hide');
+  $('who').textContent=U.name+' - '+ROLE[U.role];$('sf').classList.toggle('hide',U.role!=='SUPER');setupAcc();startApp()}).catch(e=>msg('lmsg',e.message))}
+function startApp(){const tabs=U.mustChange?['pw']:TABS[U.role];
+  $('nav').innerHTML=tabs.map(t=>'<button id="t-'+t+'" onclick="tab(\''+t+'\')">'+TL[t]+'</button>').join('')+'<button onclick="logout()">Log out</button>';
+  tab(tabs[0]);if(U.mustChange)msg('cmsg','Please set your own password before you continue.',1)}
+function logout(){T='';U=null;DATA=[];$('app').classList.add('hide');$('login').classList.remove('hide');$('lpin').value='';msg('lmsg','');$('who').textContent='Delta State member register'}
+function tab(t){['add','list','req','acc','me','pw','card','cards'].forEach(x=>{$(x).classList.toggle('hide',x!==t);const b=$('t-'+x);if(b){b.classList.toggle('on',x===t);b.setAttribute('aria-current',x===t?'page':'false')}});
+  if(t==='list')loadList();if(t==='acc')loadUsers();if(t==='req')loadReqs();if(t==='me')loadMe();if(t==='card')loadCard();if(t==='cards')loadCards()}
+function fillPos(l,p,v){const s=$(p);s.innerHTML='';POS[$(l).value].forEach(x=>s.add(new Option(x)));if(v)s.value=v}
+function parsePU(i,o){const v=$(i).value.replace(/\D/g,'');$(i).value=v;
+  $(o).textContent=v.length===9?(v.slice(0,2)!=='10'?'Not a Delta State code (should start with 10).':where(v)):''}
+
+function doPhoto(inp){const f=inp.files[0];if(!f)return;const im=new Image();im.onload=()=>{const c=document.createElement('canvas'),s=240/Math.max(im.width,im.height);
+  c.width=im.width*s;c.height=im.height*s;c.getContext('2d').drawImage(im,0,0,c.width,c.height);PHOTO=c.toDataURL('image/jpeg',.7);$('prev').src=PHOTO;$('prev').classList.remove('hide')};im.src=URL.createObjectURL(f)}
+function onQR(t){QR=t;$('qrout').textContent='Scanned: '+t.slice(0,60);const m=t.match(/10\d{7}/);if(m){$('pu').value=m[0];parsePU('pu','puinfo')}else $('qrout').textContent+=' (no polling unit code found in it - type the 9-digit code from the card)'}
+function startScan(){$('qrphoto').classList.remove('hide');
+  try{scanner=new Html5Qrcode('reader');scanner.start({facingMode:'environment'},{fps:10,qrbox:220},t=>{onQR(t);scanner.stop().then(()=>$('reader').innerHTML='')},()=>{}).catch(()=>$('qrout').textContent='Camera could not start. Use the photo option below.')}catch(e){$('qrout').textContent='Use the photo option below.'}}
+function scanPhoto(inp){if(!inp.files[0])return;new Html5Qrcode('reader').scanFile(inp.files[0],false).then(onQR).catch(()=>$('qrout').textContent='No QR code found in that photo. Try again closer and in good light.')}
+
+function saveMember(){call('addMember',{name:$('name').value,phone:$('phone').value,occupation:$('occ').value,level:$('level').value,position:$('pos').value,pu:$('pu').value,qr:QR,photo:PHOTO,memberPin:$('mpin').value},$('save'))
+  .then(()=>{msg('amsg','Member saved.',1);['name','phone','occ','pu','mpin'].forEach(i=>$(i).value='');PHOTO='';QR='';$('prev').classList.add('hide');$('puinfo').textContent='';$('qrout').textContent=''}).catch(e=>msg('amsg',e.message))}
+
+function loadList(){$('rows').textContent='Loading...';call('listMembers').then(r=>{DATA=r;renderList()}).catch(e=>$('rows').textContent=e.message)}
+function renderList(){const q=$('q').value.toLowerCase(),f=$('sf').value;
+  const r=DATA.filter(m=>(m.Name+m.Phone+m.Position+m.Level).toLowerCase().includes(q)&&(U.role!=='SUPER'||f==='all'||(f==='live'?m.Status!=='Archived':m.Status===f)));
+  $('cnt').textContent=r.length+' member'+(r.length===1?'':'s');
+  $('rows').innerHTML=r.map(m=>'<div class="m'+(m.Status!=='Active'?' dim':'')+'">'+(m.Photo?'<img alt="" src="'+esc(m.Photo)+'">':'<div class="ph"></div>')+'<div><b>'+esc(m.Name)+(m.Status!=='Active'?'<span class="tag">'+m.Status+'</span>':'')+'</b><span>'+esc(m.Level)+' '+esc(m.Position)+' - '+esc(m.Occupation)+'</span><br><span>'+esc(m.Phone)+' - '+esc(where(m.PUCode))+'</span></div>'+'<div style="display:flex;flex-direction:column;gap:6px">'+(m.Status==='Active'&&m.CardStatus==='Approved'?'<button class="sm alt" onclick="showCard(\''+m.ID+'\')">ID card</button>':'')+(U.role==='SUPER'?'<button class="sm alt" onclick="editM(\''+m.ID+'\')">Edit</button>':'')+'</div></div>').join('')||'No members found.'}
+function editM(id){const m=DATA.find(x=>x.ID===id);if(!m)return;$('eid').value=id;$('ename').value=m.Name;$('ephone').value=m.Phone;$('eocc').value=m.Occupation;
+  $('elevel').value=m.Level;fillPos('elevel','epos',m.Position);$('epu').value=m.PUCode;parsePU('epu','epuinfo');$('estatus').value=m.Status;msg('emsg','');$('editbox').classList.remove('hide');window.scrollTo(0,0)}
+function saveEdit(){call('updateMember',{id:$('eid').value,name:$('ename').value,phone:$('ephone').value,occupation:$('eocc').value,level:$('elevel').value,position:$('epos').value,pu:$('epu').value,status:$('estatus').value})
+  .then(()=>{$('editbox').classList.add('hide');loadList()}).catch(e=>msg('emsg',e.message))}
+
+function loadReqs(){call('listRequests').then(r=>{$('reqs').innerHTML=r.length?r.map(x=>'<div class="m"><div><b>'+esc(x.name)+'</b><span>'+esc(x.phone)+'</span></div><button class="sm" onclick="decide(\''+x.id+'\',true)">Approve</button><button class="sm alt" onclick="decide(\''+x.id+'\',false)">Reject</button></div>').join(''):'No requests waiting.'}).catch(e=>$('reqs').textContent=e.message)}
+function decide(id,approve){call('decideRequest',{id,approve}).then(loadReqs).catch(e=>msg('rqmsg',e.message))}
+
+function setupAcc(){const n=NEXT[U.role];$('presbtn').classList.toggle('hide',U.role!=='SUPER');if(!n)return;$('acctitle').textContent='Create '+n+' account';
+  $('lgawrap').classList.toggle('hide',U.role!=='SUPER');
+  $('codelbl').textContent=U.role==='LG'?'Ward code (2 digits)':'Polling unit code (3 digits)';
+  $('code').classList.toggle('hide',U.role==='SUPER');$('codelbl').classList.toggle('hide',U.role==='SUPER')}
+function makeUser(){const prefix=U.role==='SUPER'?'10'+$('lga').value:U.prefix+$('code').value.replace(/\D/g,'');
+  call('createUser',{name:$('an').value,phone:$('ap').value,password:$('apin').value,prefix}).then(()=>{msg('accmsg','Account created.',1);['an','ap','apin','code'].forEach(i=>$(i).value='');loadUsers()}).catch(e=>msg('accmsg',e.message))}
+let USERS=[];
+function loadUsers(){if(!NEXT[U.role])return;call('listUsers').then(r=>{USERS=r;$('ulist').innerHTML=r.map((u,i)=>'<div class="m"><div><b>'+esc(u.name)+'</b><span>'+esc(u.phone)+' - '+ROLE[u.role]+' - area '+esc(u.prefix)+'</span></div><button class="sm alt" onclick="resetPw('+i+')">Reset password</button></div>').join('')}).catch(()=>{})}
+function resetPw(i){const u=USERS[i];const p=prompt('New temporary password for '+u.name+' (min 8 characters, with upper case, lower case and a number):');if(!p)return;
+  call('resetPassword',{phone:u.phone,password:p}).then(()=>msg('accmsg','Password reset for '+u.name+'. They must change it at next login.',1)).catch(e=>msg('accmsg',e.message))}
+function changePw(){if($('npw').value!==$('npw2').value)return msg('cmsg','The two passwords do not match.');
+  call('changePassword',{oldPassword:$('opw').value,newPassword:$('npw').value},$('cbtn')).then(()=>{['opw','npw','npw2'].forEach(i=>$(i).value='');const was=U.mustChange;U.mustChange=false;if(was)startApp();else msg('cmsg','Password changed.',1)}).catch(e=>msg('cmsg',e.message))}
+
+let CARD_ID='',CA=[],CAV=[];
+function showCard(id){CARD_ID=id;tab('card')}
+function loadCard(){const box=$('cardbox');box.textContent='Loading...';$('cardback').classList.toggle('hide',U.role==='MEMBER');
+  call('getCard',{id:CARD_ID}).then(c=>{box.innerHTML='<div class="printarea">'+pair(c,'s')+'</div>';drawQR(c.qr,'qrs')}).catch(e=>box.textContent=e.message)}
+function drawQR(text,id){const el=$(id);try{const q=qrcode(0,'M');q.addData(text);q.make();el.innerHTML=q.createSvgTag(4,0).replace('<svg','<svg shape-rendering="crispEdges"')}catch(e){el.textContent='QR could not be drawn. Check your internet connection.'}}
+function pair(c,k){const p=c.pu,lga=LGAS[+p.slice(2,4)-1]||'',logo=LOGO?'<img src="'+esc(LOGO)+'" alt="">':'<span>LOGO</span>';
+  return '<div class="idc"><div class="ih"><div class="il">'+logo+'</div><div class="in">'+esc(GROUP_NAME)+'</div></div>'+
+  '<div class="ib">'+(c.photo?'<img class="ip" alt="Photo of '+esc(c.name)+'" src="'+esc(c.photo)+'">':'<div class="ip"></div>')+
+  '<div class="it"><b>'+esc(c.name)+'</b><span>'+esc(c.level==='Member'?'Member':c.level+' '+c.position)+'</span><span>Ward '+p.slice(4,6)+', '+esc(lga)+'</span><span class="no">ID: '+esc(c.id)+'</span></div></div>'+
+  '<div class="is">'+esc(c.status.toUpperCase())+' MEMBER</div></div>'+
+  '<div class="idc bk"><div class="qrw"><div class="qrs" id="qr'+k+'"></div></div><div class="it"><b>Attendance code</b><span>Show this QR at meetings. Your secretary will scan it.</span><span class="no">ID: '+esc(c.id)+'</span><span>If found, please return to '+esc(GROUP_NAME)+'.</span></div></div>'}
+function loadCards(){const apv=U.role==='SUPER'||U.role==='PRESIDENT',prt=['SUPER','LG','WARD'].indexOf(U.role)>=0;
+  $('apv').classList.toggle('hide',!apv);$('bulk').classList.toggle('hide',!prt);
+  if(apv)call('listCardApprovals').then(r=>{CA=r;renderCards()}).catch(e=>$('crows').textContent=e.message)}
+function renderCards(){const f=$('cf').value,q=$('cq').value.toLowerCase(),ap=f==='approved';
+  CAV=CA.filter(m=>(ap?m.CardStatus==='Approved':m.CardStatus!=='Approved')&&(m.Name+m.Position).toLowerCase().includes(q));
+  $('ccnt').textContent=CAV.length+' member'+(CAV.length===1?'':'s');
+  $('apall').textContent=ap?'Withdraw approval for all in this list':'Approve all in this list';$('apall').classList.toggle('alt',ap);
+  $('crows').innerHTML=CAV.map(m=>'<div class="m"><div><b>'+esc(m.Name)+'</b><span>'+esc(m.Level)+' '+esc(m.Position)+' - '+esc(where(m.PUCode))+'</span></div><button class="sm'+(ap?' alt':'')+'" onclick="setApprove([\''+m.ID+'\'],'+!ap+')">'+(ap?'Withdraw':'Approve')+'</button></div>').join('')||'Nobody in this list.'}
+function approveAll(){if(!CAV.length)return;const ok=$('cf').value!=='approved';if(!confirm((ok?'Approve ID cards for ':'Withdraw approval for ')+CAV.length+' member(s)?'))return;setApprove(CAV.map(m=>m.ID),ok)}
+function setApprove(ids,ok){call('setCardApproval',{ids,approve:ok}).then(()=>{msg('cmsg2','');loadCards()}).catch(e=>msg('cmsg2',e.message))}
+function bulkCards(){$('bulkbox').innerHTML='';msg('bmsg','');
+  call('getCards',{newOnly:$('newonly').checked},$('bbtn')).then(r=>{
+    if(!r.cards.length){$('bprint').classList.add('hide');return msg('bmsg','No cards to generate right now. Check that cards are approved, or untick the box to include cards generated before.')}
+    $('bulkbox').innerHTML='<div class="printarea">'+r.cards.map((c,i)=>'<div class="bulkrow">'+pair(c,'b'+i)+'</div>').join('')+'</div>';
+    r.cards.forEach((c,i)=>drawQR(c.qr,'qrb'+i));$('bprint').classList.remove('hide');
+    msg('bmsg',r.cards.length+' card(s) ready.'+(r.left?' '+r.left+' more waiting. Tick the box above and generate again for the next batch.':' That is all of them.'),1)}).catch(e=>msg('bmsg',e.message))}
+function makePres(){call('createPresident',{name:$('an').value,phone:$('ap').value,password:$('apin').value}).then(()=>{msg('accmsg','President account created. They must change the temporary password at first login.',1);['an','ap','apin'].forEach(i=>$(i).value='');loadUsers()}).catch(e=>msg('accmsg',e.message))}
+function loadMe(){call('getMe').then(r=>{const m=r.member;
+  $('mebox').innerHTML=(m.Photo?'<img alt="My photo" src="'+esc(m.Photo)+'" style="width:96px;height:96px;border-radius:10px;object-fit:cover">':'')+
+  '<dl><dt>Name</dt><dd>'+esc(m.Name)+'</dd><dt>Phone</dt><dd>'+esc(m.Phone)+'</dd><dt>Position</dt><dd>'+esc(m.Level)+' - '+esc(m.Position)+'</dd><dt>Occupation</dt><dd>'+esc(m.Occupation||'-')+'</dd><dt>Polling unit</dt><dd>'+esc(m.PUCode)+'</dd><dt>Area</dt><dd>'+esc(where(m.PUCode))+'</dd></dl>';
+  const p=r.request==='Pending';$('pinform').classList.toggle('hide',p);
+  msg('pmsg',p?'Your request is waiting for admin approval.':r.request==='Approved'?'Your last passcode change was approved.':r.request==='Rejected'?'Your last request was not approved.':'',p||r.request==='Approved')}).catch(e=>$('mebox').textContent=e.message)}
+function reqPin(){if($('np').value!==$('np2').value)return msg('pmsg','The two PINs do not match.');
+  call('requestPinChange',{pin:$('np').value},$('pbtn')).then(()=>{$('np').value=$('np2').value='';loadMe()}).catch(e=>msg('pmsg',e.message))}
+</script></body></html>
