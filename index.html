@@ -151,7 +151,7 @@ const LEADERS=[  // add each leader's name and photo (URL or data:image); leave 
   {role:'Public Relations Officer',name:'Full Name',photo:''},
   {role:'Mobilization Officer',name:'Full Name',photo:''},
   {role:'Treasurer',name:'Full Name',photo:''}];
-const CONTACT={phone:'',whatsapp:'',email:''};   // e.g. phone:'08012345678', whatsapp:'2348012345678', email:'info@example.com'
+const CONTACT={phone:'2348036710818',whatsapp:'2348036710818',email:''};   // e.g. phone:'08012345678', whatsapp:'2348012345678', email:'info@example.com'
 const SIL='<svg class="ph" viewBox="0 0 96 96" role="img" aria-label="Photo placeholder"><rect width="96" height="96" fill="currentColor" opacity=".25"/><circle cx="48" cy="38" r="16" fill="currentColor"/><path d="M16 96c0-20 14-32 32-32s32 12 32 32z" fill="currentColor"/></svg>';
 const esc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[c]);
 document.getElementById('leaders-grid').innerHTML=LEADERS.map(l=>'<div class="card">'+(l.photo?'<img class="ph" alt="'+esc(l.name)+'" src="'+esc(l.photo)+'">':SIL)+'<b>'+esc(l.name)+'</b><span>'+esc(l.role)+'</span></div>').join('');
